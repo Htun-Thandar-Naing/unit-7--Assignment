@@ -1,3 +1,19 @@
+feedback = " THE SPEAKER WAS GREAT but THE ROOM WAS COLD "
+
+# Step 1: Remove spaces and convert to lowercase
+cleaned = feedback.strip().lower()
+
+# Step 2: Replace speaker with presenter
+cleaned = cleaned.replace("speaker", "presenter")
+
+# Step 3: Remove extra internal spaces
+cleaned = " ".join(cleaned.split())
+
+# Step 4: Convert to title case
+final_feedback = cleaned.title()
+
+# Display the final result using an f-string
+print(f"Cleaned Feedback: {final_feedback}")
 # Step 1: Create a list of feedback messages
 feedback_list = [
     "The presenter was great and informative.",
